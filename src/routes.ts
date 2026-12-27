@@ -1,14 +1,14 @@
 import type { RouteObject } from "react-router";
-import App from "./App";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import Notes from "./pages/Notes";
 import NoteForm from "./pages/NoteForm";
-import ProtectedRoute from "./components/ProtectedRoute";
 import NotFound from "./pages/NotFound";
+import ProtectedRoute from "./components/ProtectedRoute";
+import HomeRedirect from "./components/HomeRedirect";
 
 const routes = [
-  { path: "/", Component: App },
+  { path: "/", Component: HomeRedirect },
   { path: "/login", Component: Login },
   { path: "/register", Component: Register },
   {
